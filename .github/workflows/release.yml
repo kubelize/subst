@@ -23,7 +23,7 @@ jobs:
       - uses: anchore/sbom-action/download-syft@v0.14.2
       - name: ghcr-login
         if: startsWith(github.ref, 'refs/tags/v')
-        uses: docker/login-action@465a07811f14bebb1938fbed4728c6a1ff8901fc # v1
+        uses: docker/login-action@650006c6eb7dba73a995cc03b0b2d7f5ca915bee # v1
         with:
           registry: ghcr.io
           username: ${{ github.repository_owner }}
