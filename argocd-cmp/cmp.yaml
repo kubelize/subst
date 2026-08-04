@@ -29,7 +29,5 @@ data:
           - "."
           - --env-regex
           - "^ARGOCD_ENV_.*$"
-          - --kubeconfig
-          - "/etc/kubernetes/kubeconfig"
           - --kustomize-build-options
           - "--load-restrictor LoadRestrictionsNone"

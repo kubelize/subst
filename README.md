@@ -1,6 +1,6 @@
 # Subst
 
-[![Go Report Card](https://goreportcard.com/badge/github.com/kubelize/subst)](https://goreportcard.com/report/github.com/kubelize/subst)
+[![Go Report Card](https://goreportcard.kubelize.com/badge/github.com/kubelize/subst)](https://goreportcard.kubelize.com/badge/github.com/kubelize/subst)
 
 A simple extension over kustomize, which allows further variable substitution and introduces simplified yet strong secrets management (for multi tenancy use-cases). Extends the functionality of kustomize for ArgoCD users.
 
